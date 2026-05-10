@@ -1,0 +1,119 @@
+# =============================================================================
+# NEXUS-PRIME .gitignore
+# Tracks: source under cogs/, launcher.py, tests/, configs (pyproject.toml,
+# Dockerfile, docker-compose.yml, .env.example), CLAUDE.md.
+# Excludes: secrets, virtual envs, build/test artifacts, OS/editor cruft.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Secrets — NEVER commit any of these. Only .env.example is tracked.
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*
+*.credentials.json
+
+# -----------------------------------------------------------------------------
+# Python bytecode and cache
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# -----------------------------------------------------------------------------
+# Virtual environments
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# -----------------------------------------------------------------------------
+# Build / packaging artifacts
+# -----------------------------------------------------------------------------
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+
+# -----------------------------------------------------------------------------
+# Test / coverage / type-check / lint caches
+# -----------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.tox/
+.nox/
+
+# -----------------------------------------------------------------------------
+# Logs and runtime data
+# -----------------------------------------------------------------------------
+*.log
+logs/
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Red-DiscordBot local instance data (when running outside Docker)
+.local/share/Red-DiscordBot/
+
+# -----------------------------------------------------------------------------
+# Editor / IDE — per-user config should not be shared
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Claude Code per-user local settings (project-shared settings.json may be tracked)
+.claude/settings.local.json
+
+# -----------------------------------------------------------------------------
+# OS-generated files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Jupyter / notebooks (just in case)
+# -----------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------------------------------------------------------
+# Docker / local volumes
+# -----------------------------------------------------------------------------
+docker-compose.override.yml
+.docker/

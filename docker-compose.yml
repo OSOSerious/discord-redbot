@@ -1,0 +1,136 @@
+---
+# NEXUS-PRIME Docker Compose Stack
+# Services: Redis 7 (cache + vector store) + NEXUS-PRIME Discord bot
+#
+# Usage:
+#   cp .env.example .env && $EDITOR .env
+#   docker compose up -d
+#   docker compose logs -f bot
+#   docker compose down -v   # destroys volumes — caution in production
+
+# ---------------------------------------------------------------------------
+# YAML anchor: shared defaults merged into each service
+# Combines restart policy + structured JSON logging in one anchor so the
+# Compose YAML parser only sees a single << merge key per service mapping.
+# ---------------------------------------------------------------------------
+x-defaults: &defaults
+  restart: unless-stopped
+  logging:
+    driver: "json-file"
+    options:
+      max-size: "10m"
+      max-file: "3"
+
+services:
+
+  # --------------------------------------------------------------------------
+  # Redis 7 Alpine
+  # Serves as the L2 cache (key-value / TTL) and pubsub backbone.
+  # maxmemory is configured via command args; the container memory limit is
+  # set 256 MB above that figure to give Redis's process + OS overhead room.
+  # --------------------------------------------------------------------------
+  redis:
+    <<: *defaults
+    image: redis:7-alpine
+    container_name: nexus-redis
+    ports:
+      - "127.0.0.1:6379:6379"   # Loopback-only — not reachable from the WAN
+    command: >
+      redis-server
+      --maxmemory 512mb
+      --maxmemory-policy allkeys-lru
+      --save 60 100
+      --appendonly yes
+      --appendfsync everysec
+      --loglevel notice
+      --protected-mode no
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - nexus-net
+    deploy:
+      resources:
+        limits:
+          memory: 768m    # Redis maxmemory (512m) + process + OS overhead
+          cpus: "0.50"
+        reservations:
+          memory: 128m
+          cpus: "0.10"
+
+  # --------------------------------------------------------------------------
+  # NEXUS-PRIME Discord Bot
+  # Built from the local Dockerfile (multi-stage, non-root runtime user).
+  # The cogs/ bind-mount enables live reloading during development; comment it
+  # out for a fully immutable production deployment.
+  # --------------------------------------------------------------------------
+  bot:
+    <<: *defaults
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    image: nexus-prime:latest
+    container_name: nexus-bot
+    depends_on:
+      redis:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      # Service-name DNS resolution overrides anything set in .env
+      REDIS_URL: "redis://redis:6379/0"
+      # Python runtime tuning
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONASYNCIODEBUG: "0"
+    ports:
+      - "127.0.0.1:9090:9090"   # Prometheus metrics scrape endpoint
+    volumes:
+      # Persistent bot data (Red config, user data) survives container restarts
+      - bot_data:/app/data
+      # Development cog live-reload: comment out for production immutability
+      - ./cogs:/app/cogs:ro
+    networks:
+      - nexus-net
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: "1.00"
+        reservations:
+          memory: 256m
+          cpus: "0.25"
+
+# ---------------------------------------------------------------------------
+# Networks
+# ---------------------------------------------------------------------------
+networks:
+  nexus-net:
+    driver: bridge
+    name: nexus-net
+
+# ---------------------------------------------------------------------------
+# Volumes
+# ---------------------------------------------------------------------------
+volumes:
+  redis_data:
+    driver: local
+    name: nexus-redis-data
+    # For production, replace with a managed volume driver (rexray, NFS, etc.)
+    # to enable snapshotting and off-host backups.
+
+  bot_data:
+    driver: local
+    name: nexus-bot-data
