@@ -1,12 +1,14 @@
 # ============================================================
-# nexus-bot: Wallabot Cog Install Script (API-VERIFIED)
-# Generated from scripts/repo_map.csv (regenerated 2026-05-10
-# after repo-mapper produced authoritative GitHub-API-verified
-# mappings; supersedes the prior pattern-matched version).
+# nexus-prime: Red ecosystem cog install script
 #
-# Coverage: 128 / 179 Wallabot cogs across 28 public repos +
-# 19 Red built-ins. The remaining 51 cogs need rewrites or
-# further investigation (see docs/proprietary_cogs.md).
+# Bootstraps a fresh nexus-prime instance with the curated set of
+# public Red-DiscordBot community cogs we depend on or recommend.
+# All cogs listed here have been verified via direct GitHub API
+# directory listings — see scripts/repo_map.csv for the full mapping
+# and scripts/repo_map_summary.md for repo metadata.
+#
+# Coverage: 19 Red built-ins + 128 third-party cogs across 28 repos.
+# Cogs we'll build ourselves (no public source) live in docs/custom_cogs.md.
 #
 # Run all commands in Discord as the bot owner ([p] = your prefix).
 # Order matters: load downloader first, then [p]repo add, then [p]cog install.
@@ -115,7 +117,7 @@
 # --- FlameCogs (2 cogs, MIT) ---
 [p]cog install FlameCogs PartyGames WordStats
 
-# --- gobcog (1 cog, GPL-3.0) — note: aikaterna's RPG; Backpack is the inventory module ---
+# --- gobcog (1 cog, GPL-3.0) — aikaterna's RPG; Backpack is the inventory module ---
 [p]cog install gobcog Backpack
 
 # --- Laggrons-Dumb-Cogs (1 cog, MIT, branch v3) ---
@@ -143,8 +145,8 @@
 [p]cog install Colts-Cogs Speedtest
 
 # ------------------------------------------------------------
-# Step 3: Load the cogs you actually want active right now.
-#   (You can selectively skip any of these. Adjust freely.)
+# Step 3: Load the cogs you actually want active.
+#   Adjust freely — every line below is optional.
 # ------------------------------------------------------------
 
 # AAA3A power tools
@@ -166,38 +168,34 @@
 [p]load wordle race casino pokedex fishing typeracer marriage
 
 # Information / utilities
-[p]load userinfo membercount emojiinfo seen wordstats wikipedia memberinfo system anotherpingcog
+[p]load userinfo membercount emojiinfo seen wordstats wikipedia system anotherpingcog
 
 # Word toys
 [p]load uwu mock insult compliment
 
 # ------------------------------------------------------------
 # Step 4: Sync slash commands (registers /research, /quickscan,
-# /deepdive, /verify, /sources from your existing nexus_research
-# cog plus any slash-aware new cogs)
+# /deepdive, /verify, /sources from nexus_research plus any
+# slash-aware new cogs)
 # ------------------------------------------------------------
 [p]slash sync
 
 # ============================================================
-# Cogs that need attention (51 unmapped from Wallabot):
+# Cogs we'll build ourselves (custom to nexus-prime)
 #
-# CONFIRMED PROPRIETARY (must rewrite — see docs/proprietary_cogs.md):
-#   AIEmote, AIUser, WallaGPT
+# CONFIRMED CUSTOM (no public source; rewrite in nexus style):
+#   nexus_chat (AI chatbot), nexus_aiuser (AI assistant),
+#   nexus_aiemote (sentiment-driven reactions)
 #
-# LIKELY PROPRIETARY (~25 — investigate then rewrite if needed):
-#   AdvancedBlacklist, CogCount, CogList, Confessor, Cooldown, Dig,
-#   FlashDeleter, GeekBar, HaikuDetector, HiOnly, Jail, Jerkoff, Kill,
-#   PayDay, PsychEval, QoftheD, ReactBomb, ReactLeaderboard,
-#   RoleInventory, SelfTime, Session, SharedCooldowns, Shootout,
-#   SillyPics, StickerStealer, TickChanger, Toke, VoiceToText,
-#   WordBase, WordRush
+# LIKELY CUSTOM (~28 candidates — see docs/custom_cogs.md):
+#   AdvancedBlacklist, CogCount, Dig, FlashDeleter, Jail, PayDay,
+#   PsychEval, QoftheD, ReactBomb, RoleInventory, SelfTime,
+#   SharedCooldowns, Shootout, VoiceToText, WordRush, and others
 #
-# POSSIBLY PUBLIC IN UNSCANNED REPOS (~23 — manual search needed):
-#   Acro, AddEmoji, AnonPoster, Cooldown, ErrorLogs, FakeMod,
-#   Fisherman, InviteLogger, JoinPing, LastLetter, MessageExporter,
-#   Nekos, NitroTools, Notes, RepoList, SafeSay, Sentinel,
-#   ServerCount, Shootout, TextTools, UWUify, others
+# UNDETERMINED (~20 candidates — manual GitHub search recommended):
+#   Acro, AddEmoji, AnonPoster, ErrorLogs, Fisherman, JoinPing,
+#   LastLetter, NitroTools, Notes, TextTools, UWUify, and others
 #
 # Audio/Lavalink intentionally NOT installed — requires a separate
-# Java service. See out-of-scope note in the port plan.
+# Java service. Treat as out-of-scope until infra is decided.
 # ============================================================

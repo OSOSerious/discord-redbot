@@ -1,8 +1,8 @@
 cog_name,repo_short_name,repo_url,license,branch,notes
 AAA3A_utils,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
 AFK,Seina-Cogs,https://github.com/japandotorg/Seina-Cogs,MIT,main,
-AIEmote,,,,,PROPRIETARY — no public match found; likely Wallabot-custom AI cog
-AIUser,,,,,PROPRIETARY — no public match found; likely Wallabot-custom AI cog
+AIEmote,,,,,CUSTOM — no public match found; nexus-prime to build (see docs/custom_cogs.md)
+AIUser,,,,,CUSTOM — no public match found; nexus-prime to build (see docs/custom_cogs.md)
 Acro,,,,,UNRESOLVED — not confirmed in any scanned repo
 AddEmoji,,,,,UNRESOLVED — not found in Kreusada or other scanned repos
 Admin,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
@@ -30,8 +30,8 @@ Casino,Jumper-Plugins,https://github.com/Redjumpman/Jumper-Plugins,MIT,master,Co
 Chatchart,aikaterna-cogs,https://github.com/aikaterna/aikaterna-cogs,MIT,master,Confirmed in aikaterna API
 Check,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API
 ClearChannel,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
-CogCount,,,,,UNRESOLVED — possibly Wallabot-custom meta cog
-CogList,,,,,UNRESOLVED — possibly Wallabot-custom meta cog
+CogCount,,,,,UNRESOLVED — possibly a custom meta cog
+CogList,,,,,UNRESOLVED — possibly a custom meta cog
 CogManagerUI,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in core cog (not a third-party install)
 CogPaths,Kreusada-cogs,https://github.com/Kreusada/Kreusada-cogs,MIT,master,Confirmed in Kreusada API; NOT AAA3A-cogs
 Color,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,AMBIGUOUS: FlapJack has 'colorme'; Kreusada has 'colour'. FlapJack picked.
@@ -159,7 +159,7 @@ TransferChannel,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Co
 Translate,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
 Trivia,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
 TypeRacer,npc-cogs,https://github.com/npc203/npc-cogs,MIT,main,AMBIGUOUS: also in phen-cogs. npc-cogs picked as canonical source.
-UWUify,,,,,UNRESOLVED — PCXCogs has 'uwu'; this may be a separate Wallabot variant
+UWUify,,,,,UNRESOLVED — PCXCogs has 'uwu'; this may be a separate variant
 Unbelievaboat,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API
 Userinfo,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API
 UwU,PCXCogs,https://github.com/PhasecoreX/PCXCogs,MIT,master,Confirmed in PCXCogs API
@@ -167,7 +167,7 @@ ViewPermissions,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Co
 VoiceToText,,,,,UNRESOLVED — no Redbot VoiceToText cog found
 VoiceTools,JackCogs,https://github.com/jack1142/JackCogs,MIT,master,Confirmed in JackCogs API
 VrtUtils,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API
-WallaGPT,,,,,PROPRIETARY — Wallabot-custom GPT integration cog
+AIChat,,,,,CUSTOM — nexus-prime AI chat cog (planned as nexus_chat; see docs/cog_integration_designs.md)
 Warnings,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
 Webhook,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,AMBIGUOUS: also in phen-cogs. AAA3A confirmed via API.
 Welcomer,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,AMBIGUOUS: also in brandons209/Red-bot-Cogs. Trusty picked ('welcome' folder).
