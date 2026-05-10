@@ -1,0 +1,203 @@
+# ============================================================
+# nexus-bot: Wallabot Cog Install Script (API-VERIFIED)
+# Generated from scripts/repo_map.csv (regenerated 2026-05-10
+# after repo-mapper produced authoritative GitHub-API-verified
+# mappings; supersedes the prior pattern-matched version).
+#
+# Coverage: 128 / 179 Wallabot cogs across 28 public repos +
+# 19 Red built-ins. The remaining 51 cogs need rewrites or
+# further investigation (see docs/proprietary_cogs.md).
+#
+# Run all commands in Discord as the bot owner ([p] = your prefix).
+# Order matters: load downloader first, then [p]repo add, then [p]cog install.
+# ============================================================
+
+# Load the Downloader cog (ships with Red but not loaded by default)
+[p]load downloader
+
+# ------------------------------------------------------------
+# Red-DiscordBot built-ins (19 cogs — already installed, just load)
+# ------------------------------------------------------------
+[p]load admin alias audio cleanup customcommands economy filter general image
+[p]load mod modlog mutes permissions reports streams trivia warnings cogmanagerui
+# Note: Core and Downloader are always loaded by Red itself
+
+# ------------------------------------------------------------
+# Step 1: Register all third-party repos (28 repos)
+# ------------------------------------------------------------
+[p]repo add AAA3A-cogs https://github.com/AAA3A-AAA3A/AAA3A-cogs main
+[p]repo add Trusty-cogs https://github.com/TrustyJAID/Trusty-cogs master
+[p]repo add flare-cogs https://github.com/flaree/flare-cogs main
+[p]repo add vrt-cogs https://github.com/vertyco/vrt-cogs main
+[p]repo add Dav-Cogs https://github.com/Dav-Git/Dav-Cogs main
+[p]repo add phen-cogs https://github.com/phenom4n4n/phen-cogs main
+[p]repo add FlapJack-Cogs https://github.com/flapjax/FlapJack-Cogs master
+[p]repo add vex-cogs https://github.com/Vexed01/vex-cogs main
+[p]repo add PCXCogs https://github.com/PhasecoreX/PCXCogs master
+[p]repo add aikaterna-cogs https://github.com/aikaterna/aikaterna-cogs master
+[p]repo add bounty-cogs https://github.com/i-am-zaidali/bounty-cogs main
+[p]repo add FluffyCogs https://github.com/zephyrkul/FluffyCogs main
+[p]repo add Jumper-Plugins https://github.com/Redjumpman/Jumper-Plugins master
+[p]repo add Kreusada-cogs https://github.com/Kreusada/Kreusada-cogs master
+[p]repo add JackCogs https://github.com/jack1142/JackCogs master
+[p]repo add Seina-Cogs https://github.com/japandotorg/Seina-Cogs main
+[p]repo add predacogs https://github.com/PredaaA/predacogs master
+[p]repo add Kuro-Cogs https://github.com/Kuro-Rui/Kuro-Cogs main
+[p]repo add FlameCogs https://github.com/Flame442/FlameCogs master
+[p]repo add gobcog https://github.com/aikaterna/gobcog master
+[p]repo add Laggrons-Dumb-Cogs https://github.com/retke/Laggrons-Dumb-Cogs v3
+[p]repo add npc-cogs https://github.com/npc203/npc-cogs main
+[p]repo add x26-Cogs https://github.com/Twentysix26/x26-Cogs master
+[p]repo add maxcogs https://github.com/ltzmax/maxcogs main
+[p]repo add SauriCogs https://github.com/elijabesu/SauriCogs master
+[p]repo add OB13-Cogs https://github.com/Obi-Wan3/OB13-Cogs main
+[p]repo add snail-cogs https://github.com/d0p3t/snail-cogs master
+[p]repo add Colts-Cogs https://github.com/coltoutram/Colts-Cogs master
+
+# ------------------------------------------------------------
+# Step 2: Install cogs grouped by source repo
+# ------------------------------------------------------------
+
+# --- AAA3A-cogs (22 cogs, MIT) ---
+[p]cog install AAA3A-cogs AAA3A_utils Calculator ClearChannel CommandsButtons ConsoleLogs DevUtils Dictionary DiscordEdit EditFile EmbedUtils GuildStats LinkQuoter PersonalReact ReactToCommand Reminders RolesButtons RunCode TicketTool TransferChannel ViewPermissions Webhook Wordle
+
+# --- Trusty-cogs (14 cogs, GPL-3.0) ---
+[p]cog install Trusty-cogs AutoMod CardsAgainstHumanity Compliment ExtendedModLog ImageMaker Insult Mock NotSoBot ReTrigger RoleTools ServerStats Starboard Translate Welcomer
+
+# --- flare-cogs (6 cogs, MIT) ---
+[p]cog install flare-cogs ApiTools Cashdrop News Snipe Unbelievaboat Userinfo
+
+# --- vrt-cogs (6 cogs, MIT) ---
+[p]cog install vrt-cogs AutoDocs ExtendedEconomy IdeaBoard LevelUp NoNuke VrtUtils
+
+# --- Dav-Cogs (6 cogs, MIT) ---
+[p]cog install Dav-Cogs AnonReporter CaseReader Check ModLogStats RoleSyncer StickyMember
+
+# --- phen-cogs (5 cogs, MIT) ---
+[p]cog install phen-cogs AltDentifier PetPet PhenUtils Prefix Ratings
+
+# --- FlapJack-Cogs (5 cogs, MIT) ---
+[p]cog install FlapJack-Cogs Bigmoji Color ReactPoll SmartReact WordClouds
+
+# --- vex-cogs (4 cogs, MIT) ---
+[p]cog install vex-cogs Aliases AnotherPingCog Birthday System
+
+# --- PCXCogs (4 cogs, MIT) ---
+[p]cog install PCXCogs AutoRoom NetSpeed UwU Wikipedia
+
+# --- aikaterna-cogs (4 cogs, MIT) ---
+[p]cog install aikaterna-cogs Chatchart Pingtime Seen YouTube
+
+# --- bounty-cogs (4 cogs, MIT) ---
+[p]cog install bounty-cogs Fishing LastSeen Rep Timeout
+
+# --- FluffyCogs (3 cogs, MIT) ---
+[p]cog install FluffyCogs Avatar OnEdit Rift
+
+# --- Jumper-Plugins (3 cogs, MIT) ---
+[p]cog install Jumper-Plugins Casino Pokedex Race
+
+# --- Kreusada-cogs (3 cogs, MIT) ---
+[p]cog install Kreusada-cogs CogPaths EmbedCreator Quotes
+
+# --- JackCogs (3 cogs, MIT) ---
+[p]cog install JackCogs EmojiInfo MemberCount VoiceTools
+
+# --- Seina-Cogs (2 cogs, MIT) ---
+[p]cog install Seina-Cogs AFK Purge
+
+# --- predacogs (2 cogs, MIT) ---
+[p]cog install predacogs Converters Nsfw
+
+# --- Kuro-Cogs (2 cogs, MIT) ---
+[p]cog install Kuro-Cogs DankUtils KuroTools
+
+# --- FlameCogs (2 cogs, MIT) ---
+[p]cog install FlameCogs PartyGames WordStats
+
+# --- gobcog (1 cog, GPL-3.0) — note: aikaterna's RPG; Backpack is the inventory module ---
+[p]cog install gobcog Backpack
+
+# --- Laggrons-Dumb-Cogs (1 cog, MIT, branch v3) ---
+[p]cog install Laggrons-Dumb-Cogs Say
+
+# --- npc-cogs (1 cog, MIT) ---
+[p]cog install npc-cogs TypeRacer
+
+# --- x26-Cogs (1 cog, GPL-3.0) ---
+[p]cog install x26-Cogs Index
+
+# --- maxcogs (1 cog, MIT) ---
+[p]cog install maxcogs NekosBest
+
+# --- SauriCogs (1 cog, MIT) ---
+[p]cog install SauriCogs Marriage
+
+# --- OB13-Cogs (1 cog, MIT) ---
+[p]cog install OB13-Cogs RoleSync
+
+# --- snail-cogs (1 cog, MIT) — repo is archived; consider mirroring locally ---
+[p]cog install snail-cogs Sticky
+
+# --- Colts-Cogs (1 cog, MIT) — repo low activity; verify before relying on updates ---
+[p]cog install Colts-Cogs Speedtest
+
+# ------------------------------------------------------------
+# Step 3: Load the cogs you actually want active right now.
+#   (You can selectively skip any of these. Adjust freely.)
+# ------------------------------------------------------------
+
+# AAA3A power tools
+[p]load discordedit embedutils reminders runcode tickettool autodocs commandsbuttons clearchannel calculator linkquoter dictionary
+
+# Trusty community staples
+[p]load retrigger extendedmodlog welcomer translate serverstats starboard roletools automod
+
+# vrt economy + utility
+[p]load levelup vrtutils ideaboard cashdrop extendedeconomy nonuke
+
+# AltDentifier + AutoRoom + reminders
+[p]load altdentifier autoroom remindme
+
+# Cosmetic + image
+[p]load petpet imagemaker nekosbest avatar bigmoji color
+
+# Roleplay + games
+[p]load wordle race casino pokedex fishing typeracer marriage
+
+# Information / utilities
+[p]load userinfo membercount emojiinfo seen wordstats wikipedia memberinfo system anotherpingcog
+
+# Word toys
+[p]load uwu mock insult compliment
+
+# ------------------------------------------------------------
+# Step 4: Sync slash commands (registers /research, /quickscan,
+# /deepdive, /verify, /sources from your existing nexus_research
+# cog plus any slash-aware new cogs)
+# ------------------------------------------------------------
+[p]slash sync
+
+# ============================================================
+# Cogs that need attention (51 unmapped from Wallabot):
+#
+# CONFIRMED PROPRIETARY (must rewrite — see docs/proprietary_cogs.md):
+#   AIEmote, AIUser, WallaGPT
+#
+# LIKELY PROPRIETARY (~25 — investigate then rewrite if needed):
+#   AdvancedBlacklist, CogCount, CogList, Confessor, Cooldown, Dig,
+#   FlashDeleter, GeekBar, HaikuDetector, HiOnly, Jail, Jerkoff, Kill,
+#   PayDay, PsychEval, QoftheD, ReactBomb, ReactLeaderboard,
+#   RoleInventory, SelfTime, Session, SharedCooldowns, Shootout,
+#   SillyPics, StickerStealer, TickChanger, Toke, VoiceToText,
+#   WordBase, WordRush
+#
+# POSSIBLY PUBLIC IN UNSCANNED REPOS (~23 — manual search needed):
+#   Acro, AddEmoji, AnonPoster, Cooldown, ErrorLogs, FakeMod,
+#   Fisherman, InviteLogger, JoinPing, LastLetter, MessageExporter,
+#   Nekos, NitroTools, Notes, RepoList, SafeSay, Sentinel,
+#   ServerCount, Shootout, TextTools, UWUify, others
+#
+# Audio/Lavalink intentionally NOT installed — requires a separate
+# Java service. See out-of-scope note in the port plan.
+# ============================================================
