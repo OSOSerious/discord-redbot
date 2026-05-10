@@ -135,6 +135,18 @@ Seven tiers with escalating cost/quality, classified by keyword heuristics:
 - **LLM calls** — wrapped in `run_in_executor` to avoid blocking the event loop
 - **Cost tracking** — `_estimate_cost()` per call, accumulated by model + command type, exposed via Prometheus
 
+## Cog ecosystem
+
+nexus-prime is a Red-DiscordBot instance, so it also benefits from the broader Red community-cog ecosystem. We distinguish three layers:
+
+1. **Built-in cogs** (19) — ship with Red itself: `admin`, `mod`, `audio`, `economy`, `permissions`, `trivia`, etc. Loaded with `[p]load <name>`.
+
+2. **Curated public cogs** (128 cogs across 28 third-party repos) — installed via Red's Downloader. The `scripts/install_cogs.txt` file is a Discord-runnable script that registers every recommended repo and installs the cogs we use. The full mapping is in `scripts/repo_map.csv` (verified via direct GitHub API directory listings); the `scripts/repo_map_summary.md` is the human-readable digest.
+
+3. **Custom nexus cogs** (built in this repo) — `nexus_core`, `nexus_research`, `nexus_llm`, `nexus_cache`, plus the planned roadmap in `docs/custom_cogs.md`. The architectural designs for the next wave of custom cogs (`nexus_chat`, `nexus_aiuser`, `nexus_aiemote`, `nexus_qotd`, `nexus_psych_eval`, `nexus_voice_to_text`, `nexus_dig`) live in `docs/cog_integration_designs.md` — each follows the convention guide so they share the aiohttp pool, semantic cache, cost ledger, and budget gates.
+
+To bootstrap the ecosystem on a fresh instance: run the bot, then paste the contents of `scripts/install_cogs.txt` into a channel where you have owner permissions. Adjust the `[p]load` lines at the bottom to match the cogs you actually want active.
+
 ## Configuration
 
 All runtime configuration lives in `.env` (copied from `.env.example`). Key env vars:

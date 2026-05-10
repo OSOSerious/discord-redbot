@@ -1,0 +1,180 @@
+cog_name,repo_short_name,repo_url,license,branch,notes
+AAA3A_utils,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+AFK,Seina-Cogs,https://github.com/japandotorg/Seina-Cogs,MIT,main,
+AIEmote,,,,,CUSTOM — no public match found; nexus-prime to build (see docs/custom_cogs.md)
+AIUser,,,,,CUSTOM — no public match found; nexus-prime to build (see docs/custom_cogs.md)
+Acro,,,,,UNRESOLVED — not confirmed in any scanned repo
+AddEmoji,,,,,UNRESOLVED — not found in Kreusada or other scanned repos
+Admin,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+AdvancedBlacklist,,,,,PROPRIETARY — no public match found
+Alias,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Aliases,vex-cogs,https://github.com/Vexed01/vex-cogs,MIT,main,
+AltDentifier,phen-cogs,https://github.com/phenom4n4n/phen-cogs,MIT,main,NOT PCXCogs — confirmed via phen-cogs repo contents
+AnonPoster,,,,,UNRESOLVED — not found in any scanned repo
+AnonReporter,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API
+AnotherPingCog,vex-cogs,https://github.com/Vexed01/vex-cogs,MIT,main,
+ApiTools,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API; NOT AAA3A-cogs
+Audio,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+AutoDocs,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API
+AutoMod,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+AutoRoom,PCXCogs,https://github.com/PhasecoreX/PCXCogs,MIT,master,Confirmed in PCXCogs API
+Avatar,FluffyCogs,https://github.com/zephyrkul/FluffyCogs,MIT,main,Confirmed in FluffyCogs API
+Backpack,gobcog,https://github.com/aikaterna/gobcog,GPL-3.0,master,Part of aikaterna adventure/gobcog (RPG backpack system)
+Bigmoji,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,Confirmed in FlapJack API; NOT AAA3A-cogs
+Birthday,vex-cogs,https://github.com/Vexed01/vex-cogs,MIT,main,AMBIGUOUS: also in brandons209/Red-bot-Cogs; vex-cogs picked as more maintained
+Calculator,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+CardsAgainstHumanity,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Folder named 'cah' in Trusty repo
+CaseReader,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API
+Cashdrop,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API; NOT vrt-cogs
+Casino,Jumper-Plugins,https://github.com/Redjumpman/Jumper-Plugins,MIT,master,Confirmed in Jumper-Plugins API; NOT vrt-cogs
+Chatchart,aikaterna-cogs,https://github.com/aikaterna/aikaterna-cogs,MIT,master,Confirmed in aikaterna API
+Check,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API
+ClearChannel,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
+CogCount,,,,,UNRESOLVED — possibly a custom meta cog
+CogList,,,,,UNRESOLVED — possibly a custom meta cog
+CogManagerUI,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in core cog (not a third-party install)
+CogPaths,Kreusada-cogs,https://github.com/Kreusada/Kreusada-cogs,MIT,master,Confirmed in Kreusada API; NOT AAA3A-cogs
+Color,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,AMBIGUOUS: FlapJack has 'colorme'; Kreusada has 'colour'. FlapJack picked.
+CommandsButtons,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+Compliment,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Confessor,,,,,UNRESOLVED — not found in any scanned repo
+ConsoleLogs,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API; NOT Trusty-cogs
+Converters,predacogs,https://github.com/PredaaA/predacogs,MIT,master,Confirmed in predacogs API; NOT Fixator10-Cogs
+Cooldown,,,,,UNRESOLVED — not found in any scanned repo
+Core,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+CustomCommands,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+DankUtils,Kuro-Cogs,https://github.com/Kuro-Rui/Kuro-Cogs,MIT,main,Confirmed via Red Cog Index search; NOT Fixator10-Cogs
+DevUtils,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
+Dictionary,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,AMBIGUOUS: also in aikaterna-cogs. AAA3A picked as more featured.
+Dig,,,,,UNRESOLVED — no DNS/dig cog found in scanned repos
+DiscordEdit,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+Downloader,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Economy,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+EditFile,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+EmbedCreator,Kreusada-cogs,https://github.com/Kreusada/Kreusada-cogs,MIT,master,Confirmed in Kreusada API; NOT AAA3A-cogs
+EmbedUtils,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+EmojiInfo,JackCogs,https://github.com/jack1142/JackCogs,MIT,master,Confirmed in JackCogs API; NOT Trusty-cogs
+ErrorLogs,,,,,UNRESOLVED — not found in AAA3A API scan; may be newer addition or proprietary
+ExtendedEconomy,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API
+ExtendedModLog,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+FakeMod,,,,,UNRESOLVED — not found in any scanned repo
+Filter,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Fisherman,,,,,UNRESOLVED — the c1audiu/Fisherman on GitHub is an Albion bot; no Redbot cog found
+Fishing,bounty-cogs,https://github.com/i-am-zaidali/bounty-cogs,MIT,main,Confirmed in bounty-cogs API
+FlashDeleter,,,,,UNRESOLVED — not found in any scanned repo
+GeekBar,,,,,UNRESOLVED — not found in any scanned repo
+General,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+GuildStats,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API; NOT flare-cogs
+HaikuDetector,,,,,UNRESOLVED — not found in any scanned repo
+HiOnly,,,,,UNRESOLVED — not found in any scanned repo
+IdeaBoard,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API; NOT AAA3A-cogs
+Image,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+ImageMaker,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Index,x26-Cogs,https://github.com/Twentysix26/x26-Cogs,MIT,master,Confirmed in x26-Cogs API; NOT aikaterna-cogs
+Insult,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+InviteLogger,,,,,UNRESOLVED — aikaterna has 'invites' but 'InviteLogger' not confirmed
+Jail,,,,,UNRESOLVED — no Redbot jail cog found in scanned repos
+Jerkoff,,,,,UNRESOLVED — not found in any scanned repo
+JoinPing,,,,,UNRESOLVED — flaree has 'joinmessage' (similar concept) but name mismatch
+Kill,,,,,UNRESOLVED — not found in any scanned repo
+KuroTools,Kuro-Cogs,https://github.com/Kuro-Rui/Kuro-Cogs,MIT,main,Likely from Kuro-Rui/Kuro-Cogs (author name matches); unverified by API
+LastLetter,,,,,UNRESOLVED — aikaterna API does not show 'lastletter'
+LastSeen,bounty-cogs,https://github.com/i-am-zaidali/bounty-cogs,MIT,main,Confirmed in bounty-cogs API; NOT AAA3A-cogs
+LevelUp,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API
+LinkQuoter,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,AMBIGUOUS: also in phen-cogs. AAA3A confirmed via API.
+Marriage,SauriCogs,https://github.com/elijabesu/SauriCogs,MIT,master,Confirmed via SauriCogs repo; NOT flare-cogs
+MemberCount,JackCogs,https://github.com/jack1142/JackCogs,MIT,master,Confirmed in JackCogs API; NOT aikaterna-cogs
+MessageExporter,,,,,UNRESOLVED — AAA3A has 'exportchannel' (similar) but name mismatch
+Mock,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Mod,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+ModLog,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+ModLogStats,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API
+Mutes,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Nekos,,,,,UNRESOLVED — ltzmax/maxcogs has NekosBest; no 'nekos' cog confirmed
+NekosBest,maxcogs,https://github.com/ltzmax/maxcogs,MIT,main,Confirmed in maxcogs API
+NetSpeed,PCXCogs,https://github.com/PhasecoreX/PCXCogs,MIT,master,Confirmed in PCXCogs API
+News,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API
+NitroTools,,,,,UNRESOLVED — not confirmed in AAA3A API scan
+NoNuke,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API as 'nonuke'; NOT AAA3A-cogs
+NotSoBot,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Notes,,,,,UNRESOLVED — not found in any scanned repo
+Nsfw,predacogs,https://github.com/PredaaA/predacogs,MIT,master,Confirmed in predacogs API
+OnEdit,FluffyCogs,https://github.com/zephyrkul/FluffyCogs,MIT,main,Confirmed in FluffyCogs API; NOT AAA3A-cogs
+PartyGames,FlameCogs,https://github.com/Flame442/FlameCogs,MIT,master,Confirmed in FlameCogs API; NOT AAA3A-cogs
+PayDay,,,,,UNRESOLVED — not found in any scanned repo
+Penis,,,,,UNRESOLVED — not found in any scanned repo
+Permissions,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+PersonalReact,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
+PetPet,phen-cogs,https://github.com/phenom4n4n/phen-cogs,MIT,main,Confirmed in phen-cogs API
+PhenUtils,phen-cogs,https://github.com/phenom4n4n/phen-cogs,MIT,main,Confirmed in phen-cogs API
+Pingtime,aikaterna-cogs,https://github.com/aikaterna/aikaterna-cogs,MIT,master,Confirmed in aikaterna API
+Pokedex,Jumper-Plugins,https://github.com/Redjumpman/Jumper-Plugins,MIT,master,Confirmed in Jumper-Plugins API; NOT Fixator10-Cogs
+Prefix,phen-cogs,https://github.com/phenom4n4n/phen-cogs,MIT,main,Confirmed in phen-cogs API
+PsychEval,,,,,UNRESOLVED — not found in any scanned repo
+Purge,Seina-Cogs,https://github.com/japandotorg/Seina-Cogs,MIT,main,Confirmed in Seina-Cogs API
+QoftheD,,,,,UNRESOLVED — Question-of-the-Day; not found in scanned repos
+Quotes,Kreusada-cogs,https://github.com/Kreusada/Kreusada-cogs,MIT,master,Confirmed in Kreusada API
+Race,Jumper-Plugins,https://github.com/Redjumpman/Jumper-Plugins,MIT,master,Confirmed in Jumper-Plugins API; NOT aikaterna-cogs
+Ratings,phen-cogs,https://github.com/phenom4n4n/phen-cogs,MIT,main,Confirmed in phen-cogs API
+ReTrigger,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+ReactBomb,,,,,UNRESOLVED — not found in any scanned repo
+ReactLeaderboard,,,,,UNRESOLVED — not confirmed in AAA3A API scan
+ReactPoll,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,Confirmed in FlapJack API; NOT Trusty-cogs
+ReactToCommand,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API; NOT Trusty-cogs
+Reminders,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+Rep,bounty-cogs,https://github.com/i-am-zaidali/bounty-cogs,MIT,main,Confirmed in bounty-cogs API
+RepoList,,,,,UNRESOLVED — not found in scanned repos
+Reports,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Rift,FluffyCogs,https://github.com/zephyrkul/FluffyCogs,MIT,main,Confirmed in FluffyCogs API (v3 maintained); NOT Trusty-cogs
+RoleInventory,,,,,UNRESOLVED — not found in any scanned repo
+RoleSync,OB13-Cogs,https://github.com/Obi-Wan3/OB13-Cogs,MIT,main,AMBIGUOUS: also in bounty-cogs; OB13-Cogs picked. NOT aikaterna-cogs.
+RoleSyncer,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API; NOT AAA3A-cogs
+RoleTools,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+RolesButtons,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+RunCode,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,
+Say,Laggrons-Dumb-Cogs,https://github.com/retke/Laggrons-Dumb-Cogs,GPL-3.0,v3,Confirmed in Laggrons API; NOT AAA3A-cogs
+Seen,aikaterna-cogs,https://github.com/aikaterna/aikaterna-cogs,MIT,master,AMBIGUOUS: also in AAA3A-cogs. aikaterna picked as original source.
+SelfTime,,,,,UNRESOLVED — not found in any scanned repo
+ServerStats,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Session,,,,,UNRESOLVED — not found in any scanned repo
+SharedCooldowns,,,,,UNRESOLVED — not confirmed in AAA3A API scan
+Shootout,,,,,UNRESOLVED — found reference in fork of SauriCogs but not confirmed in primary repo
+SillyPics,,,,,UNRESOLVED — not found in any scanned repo
+SmartReact,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,AMBIGUOUS: also in brandons209/Red-bot-Cogs; FlapJack picked as original. NOT Trusty-cogs.
+Snipe,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,AMBIGUOUS: also in AAA3A-cogs and npc-cogs. flaree picked as most well-known.
+Speedtest,Colts-Cogs,https://github.com/coltoutram/Colts-Cogs,MIT,master,Found in Colts-Cogs (archived repo); may need alternative
+Starboard,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,AMBIGUOUS: also in brandons209/Red-bot-Cogs. Trusty picked.
+StickerStealer,,,,,UNRESOLVED — not confirmed in AAA3A API scan
+Sticky,snail-cogs,https://github.com/d0p3t/snail-cogs,MIT,master,Confirmed via search (sticky message cog for Red v3); archived repo
+StickyMember,Dav-Cogs,https://github.com/Dav-Git/Dav-Cogs,MIT,main,Confirmed in Dav-Cogs API; NOT Trusty-cogs
+Streams,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+System,vex-cogs,https://github.com/Vexed01/vex-cogs,MIT,main,Confirmed in vex-cogs API
+TCGCard,,,,,UNRESOLVED — not found in any scanned repo
+TextTools,,,,,UNRESOLVED — Kreusada has 'texteditor' (similar) but name mismatch
+TickChanger,,,,,UNRESOLVED — not confirmed in AAA3A API scan
+TicketTool,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
+Timeout,bounty-cogs,https://github.com/i-am-zaidali/bounty-cogs,MIT,main,Confirmed in bounty-cogs API
+Toke,,,,,UNRESOLVED — not found in any scanned repo
+TransferChannel,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API; NOT Trusty-cogs
+Translate,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,Confirmed in Trusty API
+Trivia,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+TypeRacer,npc-cogs,https://github.com/npc203/npc-cogs,MIT,main,AMBIGUOUS: also in phen-cogs. npc-cogs picked as canonical source.
+UWUify,,,,,UNRESOLVED — PCXCogs has 'uwu'; this may be a separate variant
+Unbelievaboat,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API
+Userinfo,flare-cogs,https://github.com/flaree/flare-cogs,MIT,main,Confirmed in flaree API
+UwU,PCXCogs,https://github.com/PhasecoreX/PCXCogs,MIT,master,Confirmed in PCXCogs API
+ViewPermissions,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Confirmed in AAA3A API
+VoiceToText,,,,,UNRESOLVED — no Redbot VoiceToText cog found
+VoiceTools,JackCogs,https://github.com/jack1142/JackCogs,MIT,master,Confirmed in JackCogs API
+VrtUtils,vrt-cogs,https://github.com/vertyco/vrt-cogs,MIT,main,Confirmed in vrt-cogs API
+AIChat,,,,,CUSTOM — nexus-prime AI chat cog (planned as nexus_chat; see docs/cog_integration_designs.md)
+Warnings,Red-DiscordBot,https://github.com/Cog-Creators/Red-DiscordBot,GPL-3.0,V3/develop,Red built-in
+Webhook,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,AMBIGUOUS: also in phen-cogs. AAA3A confirmed via API.
+Welcomer,Trusty-cogs,https://github.com/TrustyJAID/Trusty-cogs,GPL-3.0,master,AMBIGUOUS: also in brandons209/Red-bot-Cogs. Trusty picked ('welcome' folder).
+Wikipedia,PCXCogs,https://github.com/PhasecoreX/PCXCogs,MIT,master,Confirmed in PCXCogs API
+WordBase,,,,,UNRESOLVED — not found in any scanned repo
+WordClouds,FlapJack-Cogs,https://github.com/flapjax/FlapJack-Cogs,MIT,master,Confirmed in FlapJack API
+WordRush,,,,,UNRESOLVED — not found in any scanned repo
+WordStats,FlameCogs,https://github.com/Flame442/FlameCogs,MIT,master,Confirmed in FlameCogs API; NOT Fixator10-Cogs
+Wordle,AAA3A-cogs,https://github.com/AAA3A-AAA3A/AAA3A-cogs,MIT,main,Folder named 'wordlegame' in AAA3A API
+YouTube,aikaterna-cogs,https://github.com/aikaterna/aikaterna-cogs,MIT,master,Confirmed in aikaterna API
